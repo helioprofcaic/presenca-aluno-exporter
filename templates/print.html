@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impressão de QR Codes</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/print.css') }}">
+    <style>
+        
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="no-print">
+            <div class="header-container">
+                <h1>Impressão de QR Codes</h1>
+                <a href="/" class="button-report">🏠 Voltar ao Relatório</a>
+            </div>
+            <div class="filters">
+                <label for="turma-filter">Filtrar por Turma:</label>
+                <select id="turma-filter">
+                    <option value="all">Todas as Turmas</option>
+                </select>
+
+                <label for="ra-filter">Filtrar por RA:</label>
+                <input type="text" id="ra-filter" placeholder="Digite o RA do aluno...">
+
+                <button id="print-button">Imprimir</button>
+            </div>
+        </div>
+        <div id="qr-code-grid">
+            <p class="no-data">Carregando dados...</p>
+        </div>
+    </div>
+
+    <footer class="no-print">
+        <p><strong>Documentação do Projeto</strong></p>
+        <ul>
+            <li><a href="/docs/como-usar.md" target="_blank" rel="noopener noreferrer">Como Usar a Aplicação</a></li>
+            <li><a href="/docs/arquitetura-flask.md" target="_blank" rel="noopener noreferrer">Entendendo a Arquitetura</a></li>
+            <li><a href="/docs/Documentation.md" target="_blank" rel="noopener noreferrer">Documentação Técnica</a></li>
+        </ul>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/print.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatório de Presença de Alunos</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <style>
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header-container">
+    <h1>Relatório de Presença de Alunos</h1>
+    
+    <div class="header-actions">
+        <a href="/print" class="button-print">🖨️ Página de Impressão</a>
+        
+        <div class="menu-container">
+            <div class="menu-header" onclick="toggleMenu()">
+                🔗 Mais Opções
+            </div>
+            
+            <div class="menu-links" id="myMenu">
+                <ul>
+                    <li><a href="/docs/como-usar.md" target="_blank" rel="noopener noreferrer">Como Usar a Aplicação</a></li>
+                    <li><a href="/docs/arquitetura-flask.md" target="_blank" rel="noopener noreferrer">Entendendo a Arquitetura</a></li>
+                    <li><a href="/docs/Documentation.md" target="_blank" rel="noopener noreferrer">Documentação Técnica</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    </div>
+    </div>
+        </div>
+
+        <div class="filters">
+            <label for="turma-filter">Filtrar por Turma:</label>
+            <select id="turma-filter">
+                <option value="all">Todas as Turmas</option>
+            </select>
+
+            <label for="search-filter">Buscar por Nome/RA:</label>
+            <input type="text" id="search-filter" placeholder="Digite o nome ou RA do aluno...">
+        </div>
+
+        <div id="report-container">
+            <p class="loading-data">Carregando dados dos alunos...</p>
+            <!-- Dados dos alunos serão carregados dinamicamente aqui -->
+        </div>
+    </div>
+
+    <script>
+        // Função para alternar a visibilidade do menu
+    function toggleMenu() {
+    // Pega o submenu pelo seu ID
+    const menu = document.getElementById("myMenu");
+    
+    // Alterna a classe 'active', controlando a visibilidade e o padding via CSS
+    menu.classList.toggle("active");
+}
+</script>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

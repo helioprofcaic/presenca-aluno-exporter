@@ -1,0 +1,177 @@
+
+/* ------------------ SEÇÕES FORNECIDAS PELO USUÁRIO (Base e Ajustes de Layout) ------------------ */
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    /* Ajustado para melhor leitura técnica */
+    line-height: 1.7; 
+    margin: 0;
+    background-color: #f0f2f5;
+    color: #1c1e21;
+    /* Aumenta o tamanho base da fonte para melhorar a legibilidade */
+    font-size: 1.40em; 
+}
+
+.container {
+    /* Ocupa até 86% da largura da tela */
+    max-width: 86%; 
+    /* Garante que o container não fique muito estreito em telas pequenas */
+    min-width: 700px; 
+    
+    margin: 40px auto; 
+    background-color: #f2f4f5; 
+    padding: 30px 40px; 
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2, h3 {
+    color: #1877f2;
+    padding-bottom: 10px;
+    /* Ajustes na hierarquia dos títulos */
+}
+
+code {
+    background-color: #f7f8fa;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+    /* Garante que o código inline seja legível */
+    font-size: 0.95em; 
+}
+
+pre {
+    background-color: #f7f8fa;
+    padding: 15px;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin: 20px 0; 
+}
+
+pre code {
+    padding: 0;
+    background-color: transparent;
+}
+
+a {
+    color: #1877f2;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #0d4a99;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ------------------ ESTILOS ADICIONAIS PARA O CONTEÚDO (Tamanhos e Destaques) ------------------ */
+
+/* Títulos Específicos */
+h1 {
+    font-size: 2.4em;
+    margin-top: 0;
+    border-bottom: 2px solid #f0f2f5;
+}
+
+h2 {
+    font-size: 2em;
+    margin-top: 30px;
+    /* Linha azul para destaque na lateral */
+    border-left: 5px solid #1877f2; 
+    padding-left: 15px;
+    border-bottom: none;
+}
+
+h3 {
+    font-size: 1.6em;
+    margin-top: 25px;
+    color: #333;
+    border-bottom: none;
+}
+
+/* Parágrafos e Listas */
+p {
+    margin-bottom: 1.2em;
+}
+
+ul, ol {
+    margin-bottom: 1.2em;
+    padding-left: 25px;
+    line-height: 1.6; 
+}
+
+li {
+    margin-bottom: 0.5em;
+}
+
+/* Citações (Blockquotes) */
+blockquote {
+    border-left: 4px solid #4CAF50;
+    background-color: #e6ffec; 
+    padding: 10px 20px;
+    margin: 20px 0;
+    color: #4CAF50;
+    font-style: italic;
+    border-radius: 4px;
+    line-height: 1.6;
+}
+
+/* Tabelas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid #dddfe2;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #d1d8df; 
+    font-weight: bold;
+    color: #1c1e21;
+}
+
+/* ------------------ ESTILIZAÇÃO DO BOTÃO VOLTAR (FINAL) ------------------ */
+
+/* Estilo para o link de Retorno */
+.container > a[href="/"] {
+    display: inline-block; 
+    padding: 8px 15px; 
+    margin-bottom: 30px; 
+    
+    color: #1877f2; 
+    background-color: transparent;
+    border: 1px solid #1877f2; 
+    border-radius: 4px; 
+    
+    text-decoration: none; 
+    font-weight: bold;
+    /* Ajustado para ser maior */
+    font-size: 1.05em;
+
+    transition: all 0.2s ease-in-out;
+}
+
+/* Efeito ao passar o mouse */
+.container > a[href="/"]:hover {
+    color: white; 
+    background-color: #1877f2; 
+    text-decoration: none; 
+    box-shadow: 0 2px 4px rgba(24, 119, 242, 0.4); 
+}
